@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+[新功能]
